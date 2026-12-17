@@ -28,7 +28,8 @@ import SectionHeading from "./SectionHeading";
 const skillGroups = [
   {
     title: "Frontend Skills",
-    color: "bg-secondary",
+    color:
+      "bg-secondary dark:bg-secondary/15 dark:text-[#f4c2c3] dark:ring-1 dark:ring-secondary/40",
     skills: [
       { name: "Angular", icon: SiAngular },
       { name: "React.js", icon: SiReact },
@@ -47,7 +48,8 @@ const skillGroups = [
   },
   {
     title: "Backend Skills",
-    color: "bg-primary",
+    color:
+      "bg-primary dark:bg-primary/25 dark:text-[#c3d6ec] dark:ring-1 dark:ring-primary/60",
     skills: [
       { name: "Node.js", icon: SiNodedotjs },
       { name: "Nest.js", icon: SiNestjs },
@@ -57,7 +59,8 @@ const skillGroups = [
   },
   {
     title: "Database",
-    color: "bg-accent dark:bg-[#475d78]",
+    color:
+      "bg-accent dark:bg-slate-400/15 dark:text-slate-200 dark:ring-1 dark:ring-slate-400/40",
     skills: [
       { name: "PostgreSQL", icon: SiPostgresql },
       { name: "MongoDB", icon: SiMongodb },
@@ -65,7 +68,8 @@ const skillGroups = [
   },
   {
     title: "Tools & Others",
-    color: "bg-[#6D5C55]",
+    color:
+      "bg-[#6D5C55] dark:bg-[#a08a80]/15 dark:text-[#e6d6cf] dark:ring-1 dark:ring-[#a08a80]/40",
     skills: [
       { name: "Git", icon: SiGit },
       { name: "GitHub", icon: SiGithub },

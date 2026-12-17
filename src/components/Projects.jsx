@@ -99,14 +99,14 @@ const Projects = () => {
 
   return (
     <section id="projects">
-      <div className="h-auto py-24 px-4 sm:px-6 lg:px-8 bg-primary">
+      <div className="h-auto py-24 px-4 sm:px-6 lg:px-8 bg-band">
         <div className="max-w-6xl mx-auto">
           <SectionHeading title="PROJECTS" light />
           <div className="space-y-8 lg:space-y-10">
             {projectData.map((project) => (
               <Reveal key={project.id}>
               <article
-                className="grid grid-cols-1 md:grid-cols-5 bg-surface rounded-2xl overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-2xl"
+                className="grid grid-cols-1 md:grid-cols-5 bg-surface rounded-2xl overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-2xl dark:ring-1 dark:ring-white/10 dark:shadow-black/40"
               >
                 <div className="min-w-0 md:col-span-3 bg-surface-muted pt-4 md:py-6">
                   <ProjectCarousel

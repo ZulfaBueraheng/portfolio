@@ -12,13 +12,6 @@ const Home = () => {
       <div className="relative z-10 px-10 sm:px-2 lg:px-10 xl:px-0 grid w-full max-w-6xl grid-cols-1 sm:grid-cols-2 items-center lg:gap-12">
         {/* Left Side */}
         <div className="sm:pl-10 lg:pl-16 xl:pl-0 text-center sm:text-left">
-          <p className="inline-flex items-center gap-2 text-xs lg:text-sm xl:text-base font-medium text-brand-ink bg-surface/70 border border-line px-3 py-1 rounded-full mb-3 xl:mb-5">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75 animate-ping"></span>
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
-            </span>
-            Building ERP systems @ Bookengine
-          </p>
           <h1 className="text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-bold leading-[1.2] mb-3 xl:mb-6">
             <span className="text-transparent text-stroke">Hello,</span>
             <br />
@@ -36,7 +29,7 @@ const Home = () => {
               href="/Resume_ZulfaBueraheng.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block text-sm lg:text-base font-semibold text-white bg-accent hover:bg-secondary px-6 lg:px-8 py-2 lg:py-2.5 rounded-full border-2 border-accent hover:border-secondary transition-colors"
+              className="inline-block text-sm lg:text-base font-semibold text-white bg-accent hover:bg-secondary px-6 lg:px-8 py-2 lg:py-2.5 rounded-full border-2 border-accent hover:border-secondary dark:bg-secondary dark:border-secondary dark:hover:bg-[#a95c5e] dark:hover:border-[#a95c5e] transition-colors"
             >
               View Resume
             </a>
@@ -59,8 +52,12 @@ const Home = () => {
         </div>
 
         {/* Right Side */}
-        <div className="flex items-center justify-center">
-          <div className="w-80 sm:w-80 md:w-100 lg:w-120 xl:w-140 mt-6 sm:mt-0">
+        <div className="relative flex items-center justify-center">
+          <div
+            aria-hidden="true"
+            className="hidden dark:block absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3/4 aspect-square rounded-full bg-primary/35 blur-3xl"
+          ></div>
+          <div className="relative w-80 sm:w-80 md:w-100 lg:w-120 xl:w-140 mt-6 sm:mt-0">
             <svg
               viewBox="0 0 200 200"
               xmlns="http://www.w3.org/2000/svg"

@@ -113,7 +113,7 @@ const Contact = () => {
               d="M 0,700 L 0,131 C 99.17857142857142,129.46428571428572 198.35714285714283,127.92857142857142 315,140 C 431.64285714285717,152.07142857142858 565.75,177.75000000000003 682,170 C 798.25,162.24999999999997 896.6428571428571,121.07142857142857 1020,109 C 1143.357142857143,96.92857142857143 1291.6785714285716,113.96428571428572 1440,131 L 1440,700 L 0,700 Z"
               stroke="none"
               strokeWidth="0"
-              fill="#4a698a"
+              style={{ fill: "var(--color-band)" }}
               fillOpacity="0.4"
               className="transition-all duration-300 ease-in-out delay-150 path-0"
               transform="rotate(-180 720 350)"
@@ -122,7 +122,7 @@ const Contact = () => {
               d="M 0,700 L 0,306 C 115.39285714285714,266.92857142857144 230.78571428571428,227.85714285714283 338,250 C 445.2142857142857,272.14285714285717 544.25,355.50000000000006 670,359 C 795.75,362.49999999999994 948.2142857142858,286.1428571428571 1081,264 C 1213.7857142857142,241.8571428571429 1326.892857142857,273.92857142857144 1440,306 L 1440,700 L 0,700 Z"
               stroke="none"
               strokeWidth="0"
-              fill="#4a698a"
+              style={{ fill: "var(--color-band)" }}
               fillOpacity="0.53"
               className="transition-all duration-300 ease-in-out delay-150 path-1"
               transform="rotate(-180 720 350)"
@@ -131,7 +131,7 @@ const Contact = () => {
               d="M 0,700 L 0,481 C 117.5,460.75 235,440.5 352,432 C 469,423.5 585.4999999999999,426.75000000000006 715,425 C 844.5000000000001,423.24999999999994 987,416.50000000000006 1110,425 C 1233,433.49999999999994 1336.5,457.25 1440,481 L 1440,700 L 0,700 Z"
               stroke="none"
               strokeWidth="0"
-              fill="#4a698a"
+              style={{ fill: "var(--color-band)" }}
               fillOpacity="1"
               className="transition-all duration-300 ease-in-out delay-150 path-2"
               transform="rotate(-180 720 350)"
@@ -278,8 +278,8 @@ const Contact = () => {
                     status === "sent"
                       ? "bg-green-600 text-white cursor-default"
                       : status === "sending"
-                      ? "text-white bg-gradient-to-r from-accent to-[#88A1BF] opacity-80 cursor-wait"
-                      : "text-white bg-gradient-to-r from-accent to-[#88A1BF] transform hover:scale-105 hover:shadow-lg hover:from-secondary hover:to-[#9D4345] cursor-pointer"
+                      ? "text-white bg-gradient-to-r from-accent to-[#88A1BF] dark:from-primary dark:to-[#7d9cc0] opacity-80 cursor-wait"
+                      : "text-white bg-gradient-to-r from-accent to-[#88A1BF] dark:from-primary dark:to-[#7d9cc0] transform hover:scale-105 hover:shadow-lg hover:from-secondary hover:to-[#9D4345] dark:hover:from-secondary dark:hover:to-[#9D4345] cursor-pointer"
                   }`}
                 >
                   {status === "sending" && (
