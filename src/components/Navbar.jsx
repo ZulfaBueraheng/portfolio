@@ -22,6 +22,9 @@ const Navbar = () => {
   useEffect(() => {
     const sections = document.querySelectorAll("section[id]");
 
+    // Shrink the observed area to a 1px line across the middle of the
+    // viewport, so whichever section crosses that line is the active one.
+    // This works no matter how tall a section is.
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -30,11 +33,11 @@ const Navbar = () => {
           }
         });
       },
-      { threshold: 0.6 }
+      { rootMargin: "-50% 0px -50% 0px", threshold: 0 }
     );
 
     sections.forEach((section) => observer.observe(section));
-    return () => sections.forEach((section) => observer.unobserve(section));
+    return () => observer.disconnect();
   }, []);
 
   return (

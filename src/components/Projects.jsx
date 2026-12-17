@@ -4,9 +4,9 @@ import Slider from "react-slick";
 import Reveal from "./Reveal";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import auto1 from "../assets/projects/auto-service/Home.png";
-import auto2 from "../assets/projects/auto-service/History.png";
-import auto3 from "../assets/projects/auto-service/Report.png";
+import auto1 from "../assets/projects/auto-service/Home.webp";
+import auto2 from "../assets/projects/auto-service/History.webp";
+import auto3 from "../assets/projects/auto-service/Report.webp";
 
 const Projects = () => {
   const projectData = [
