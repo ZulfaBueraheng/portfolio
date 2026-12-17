@@ -19,12 +19,12 @@ const Home = () => {
             </span>
             Building ERP systems @ Bookengine
           </p>
-          <h1 className="text-4xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-bold leading-[1.2] mb-3 xl:mb-6">
+          <h1 className="text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-bold leading-[1.2] mb-3 xl:mb-6">
             <span className="text-transparent text-stroke">Hello,</span>
             <br />
             <span className="text-brand">I'm Zulfa</span>
           </h1>
-          <p className="text-lg md:text-xl lg:text-2xl xl:text-3xl text-ink mb-2 lg:mb-4">
+          <p className="text-xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl text-ink mb-2 lg:mb-4">
             Full Stack Developer
           </p>
           <p className="text-sm md:text-base lg:text-lg xl:text-xl font-medium leading-relaxed text-muted max-w-xl mx-auto sm:mx-0 mb-4 lg:mb-6">
