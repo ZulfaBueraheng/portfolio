@@ -1,3 +1,5 @@
+import Reveal from "./Reveal";
+
 const experiences = [
   {
     role: "Programmer (Full Stack)",
@@ -43,7 +45,12 @@ const Experience = () => {
             className="absolute left-[7px] sm:left-[9px] top-2 bottom-2 w-0.5 bg-gray-200"
           ></span>
           {experiences.map((exp, idx) => (
-            <li key={idx} className="relative pl-8 sm:pl-12 lg:pl-14">
+            <Reveal
+              as="li"
+              key={idx}
+              delay={idx * 120}
+              className="relative pl-8 sm:pl-12 lg:pl-14"
+            >
               <span
                 aria-hidden="true"
                 className={`absolute left-0 top-1.5 h-4 w-4 sm:h-5 sm:w-5 rounded-full border-4 border-white ring-2 ${
@@ -88,7 +95,7 @@ const Experience = () => {
                   </span>
                 ))}
               </div>
-            </li>
+            </Reveal>
           ))}
         </ol>
       </div>

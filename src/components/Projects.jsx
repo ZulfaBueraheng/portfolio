@@ -1,6 +1,7 @@
 import { useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Github } from "lucide-react";
 import Slider from "react-slick";
+import Reveal from "./Reveal";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import auto1 from "../assets/projects/auto-service/Home.png";
@@ -104,8 +105,8 @@ const Projects = () => {
           </h1>
           <div className="space-y-8 lg:space-y-10">
             {projectData.map((project) => (
+              <Reveal key={project.id}>
               <article
-                key={project.id}
                 className="grid grid-cols-1 md:grid-cols-5 bg-white rounded-2xl overflow-hidden shadow-md transition-shadow duration-300 hover:shadow-2xl"
               >
                 <div className="min-w-0 md:col-span-3 bg-gray-50 pt-4 md:py-6">
@@ -166,6 +167,7 @@ const Projects = () => {
                   </div>
                 </div>
               </article>
+              </Reveal>
             ))}
           </div>
         </div>
