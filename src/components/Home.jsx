@@ -1,3 +1,5 @@
+import { Github } from "lucide-react";
+
 const Home = () => {
   return (
     <section
@@ -8,6 +10,13 @@ const Home = () => {
       <div className="absolute mt-12 lg:mt-6 px-10 sm:px-2 lg:px-10 xl:px-0 grid w-full max-w-6xl grid-cols-1 sm:grid-cols-2 items-center lg:gap-12">
         {/* Left Side */}
         <div className="sm:pl-10 lg:pl-16 xl:pl-0 text-center sm:text-left">
+          <p className="inline-flex items-center gap-2 text-xs lg:text-sm xl:text-base font-medium text-accent bg-white/70 border border-gray-300 px-3 py-1 rounded-full mb-3 xl:mb-5">
+            <span className="relative flex h-2 w-2">
+              <span className="absolute inline-flex h-full w-full rounded-full bg-green-500 opacity-75 animate-ping"></span>
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500"></span>
+            </span>
+            Building ERP systems @ Bookengine
+          </p>
           <h1 className="text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-bold leading-[1.2] mb-3 xl:mb-6">
             <span className="text-transparent text-stroke">Hello,</span>
             <br />
@@ -20,14 +29,31 @@ const Home = () => {
             I build web applications end to end, from clean, responsive
             interfaces to the APIs and databases behind them.
           </p>
-          <a
-            href="/Resume_ZulfaBueraheng.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block text-sm md:text-base lg:text-lg xl:text-xl font-semibold text-white bg-accent hover:bg-secondary px-8 lg:px-10 py-2 lg:py-3 rounded-full transition-colors"
-          >
-            View Resume
-          </a>
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3">
+            <a
+              href="/Resume_ZulfaBueraheng.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block text-sm md:text-base lg:text-lg xl:text-xl font-semibold text-white bg-accent hover:bg-secondary px-6 lg:px-10 py-2 lg:py-3 rounded-full border-2 border-accent hover:border-secondary transition-colors"
+            >
+              View Resume
+            </a>
+            <a
+              href="#contact"
+              className="inline-block text-sm md:text-base lg:text-lg xl:text-xl font-semibold text-accent bg-white/60 hover:bg-accent hover:text-white px-6 lg:px-10 py-2 lg:py-3 rounded-full border-2 border-accent transition-colors"
+            >
+              Contact Me
+            </a>
+            <a
+              href="https://github.com/ZulfaBueraheng"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub profile"
+              className="inline-flex items-center justify-center p-2 lg:p-3 text-accent hover:text-secondary transition-colors"
+            >
+              <Github className="w-6 h-6 lg:w-7 lg:h-7" />
+            </a>
+          </div>
         </div>
 
         {/* Right Side */}
