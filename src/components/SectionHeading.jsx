@@ -5,7 +5,7 @@ const SectionHeading = ({ title, subtitle, light = false, className = "" }) => {
     <div className={`text-center mb-6 sm:mb-10 xl:mb-14 ${className}`}>
       <h2
         className={`text-xl sm:text-2xl md:text-3xl xl:text-4xl font-bold tracking-wide ${
-          light ? "text-white" : "text-gray-900"
+          light ? "text-white" : "text-ink"
         }`}
       >
         {title}
@@ -14,7 +14,7 @@ const SectionHeading = ({ title, subtitle, light = false, className = "" }) => {
       {subtitle && (
         <p
           className={`text-xs sm:text-sm md:text-base xl:text-lg leading-relaxed mt-4 max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto ${
-            light ? "text-white/90" : "text-gray-600"
+            light ? "text-white/90" : "text-muted"
           }`}
         >
           {subtitle}

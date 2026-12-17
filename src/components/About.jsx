@@ -1,5 +1,80 @@
+import {
+  SiAngular,
+  SiBootstrap,
+  SiCss,
+  SiExpress,
+  SiFigma,
+  SiGit,
+  SiGithub,
+  SiHtml5,
+  SiJavascript,
+  SiLine,
+  SiMongodb,
+  SiMui,
+  SiNestjs,
+  SiNodedotjs,
+  SiPostgresql,
+  SiPostman,
+  SiReact,
+  SiSass,
+  SiTailwindcss,
+  SiTypescript,
+  SiVuedotjs,
+} from "react-icons/si";
+import { MonitorSmartphone, Network } from "lucide-react";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
+
+const skillGroups = [
+  {
+    title: "Frontend Skills",
+    color: "bg-secondary",
+    skills: [
+      { name: "Angular", icon: SiAngular },
+      { name: "React.js", icon: SiReact },
+      { name: "Vue.js", icon: SiVuedotjs },
+      { name: "React Native", icon: SiReact },
+      { name: "TypeScript", icon: SiTypescript },
+      { name: "JavaScript", icon: SiJavascript },
+      { name: "HTML", icon: SiHtml5 },
+      { name: "CSS", icon: SiCss },
+      { name: "SCSS", icon: SiSass },
+      { name: "Tailwind CSS", icon: SiTailwindcss },
+      { name: "Bootstrap", icon: SiBootstrap },
+      { name: "Material UI", icon: SiMui },
+      { name: "Responsive Design", icon: MonitorSmartphone },
+    ],
+  },
+  {
+    title: "Backend Skills",
+    color: "bg-primary",
+    skills: [
+      { name: "Node.js", icon: SiNodedotjs },
+      { name: "Nest.js", icon: SiNestjs },
+      { name: "Express.js", icon: SiExpress },
+      { name: "RESTful API", icon: Network },
+    ],
+  },
+  {
+    title: "Database",
+    color: "bg-accent dark:bg-[#475d78]",
+    skills: [
+      { name: "PostgreSQL", icon: SiPostgresql },
+      { name: "MongoDB", icon: SiMongodb },
+    ],
+  },
+  {
+    title: "Tools & Others",
+    color: "bg-[#6D5C55]",
+    skills: [
+      { name: "Git", icon: SiGit },
+      { name: "GitHub", icon: SiGithub },
+      { name: "Postman", icon: SiPostman },
+      { name: "Figma", icon: SiFigma },
+      { name: "LINE Messaging API", icon: SiLine },
+    ],
+  },
+];
 
 const stats = [
   { value: "1+", label: "Years of professional experience" },
@@ -11,7 +86,7 @@ const About = () => {
   return (
     <section
       id="about"
-      className="lg:min-h-screen py-14 sm:py-16 lg:pt-20 px-10 sm:px-15 md:px-12 lg:px-15 xl:px-8 bg-[#F2F5F8]"
+      className="lg:min-h-screen py-14 sm:py-16 lg:pt-20 px-10 sm:px-15 md:px-12 lg:px-15 xl:px-8 bg-surface-alt"
     >
       <div className="max-w-6xl mx-auto text-center">
         <SectionHeading
@@ -20,7 +95,7 @@ const About = () => {
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-0 lg:gap-10 text-left">
-          <Reveal className="text-sm sm:text-base xl:text-lg text-gray-700 leading-relaxed">
+          <Reveal className="text-sm sm:text-base xl:text-lg text-body leading-relaxed">
             <p className="mb-2 sm:mb-3 lg:mb-6">
               I’m a Full Stack Developer who enjoys turning complex problems
               into simple, intuitive solutions. I currently work on an
@@ -50,13 +125,13 @@ const About = () => {
               {stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="bg-white rounded-xl shadow-sm px-2 py-3 sm:py-4"
+                  className="bg-surface rounded-xl shadow-sm px-2 py-3 sm:py-4"
                 >
                   <dt className="sr-only">{stat.label}</dt>
-                  <dd className="text-2xl sm:text-3xl xl:text-4xl font-bold text-primary">
+                  <dd className="text-2xl sm:text-3xl xl:text-4xl font-bold text-brand">
                     {stat.value}
                   </dd>
-                  <dd className="text-xs sm:text-sm text-gray-600 mt-1 leading-snug">
+                  <dd className="text-xs sm:text-sm text-muted mt-1 leading-snug">
                     {stat.label}
                   </dd>
                 </div>
@@ -68,87 +143,24 @@ const About = () => {
             delay={150}
             className="md:pl-10 lg:pl-0 space-y-6 lg:space-y-8"
           >
-            <div>
-              <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
-                Frontend Skills
-              </h3>
-              <div className="flex flex-wrap gap-2 ">
-                {[
-                  "Angular",
-                  "React.js",
-                  "Vue.js",
-                  "React Native",
-                  "TypeScript",
-                  "JavaScript",
-                  "HTML",
-                  "CSS",
-                  "SCSS",
-                  "Tailwind CSS",
-                  "Bootstrap",
-                  "Material UI",
-                  "Responsive Design",
-                ].map((skill) => (
-                  <span
-                    key={skill}
-                    className="text-xs sm:text-sm text-white bg-secondary px-3 py-1 rounded-full"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
-                Backend Skills
-              </h3>
-              <div className="flex flex-wrap gap-2">
-                {["Node.js", "Nest.js", "Express.js", "RESTful API"].map(
-                  (skill) => (
-                    <span
-                      key={skill}
-                      className="text-xs sm:text-sm text-white bg-primary px-3 py-1 rounded-full"
+            {skillGroups.map((group) => (
+              <div key={group.title}>
+                <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
+                  {group.title}
+                </h3>
+                <ul className="flex flex-wrap gap-2">
+                  {group.skills.map((skill) => (
+                    <li
+                      key={skill.name}
+                      className={`inline-flex items-center gap-1.5 text-xs sm:text-sm text-white px-3 py-1 rounded-full ${group.color}`}
                     >
-                      {skill}
-                    </span>
-                  )
-                )}
+                      <skill.icon aria-hidden="true" className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" />
+                      {skill.name}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-
-            <div>
-              <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
-                Database
-              </h3>
-              <div className="flex flex-wrap gap-2">
-                {["PostgreSQL", "MongoDB"].map((skill) => (
-                  <span
-                    key={skill}
-                    className="text-xs sm:text-sm text-white bg-accent px-3 py-1 rounded-full"
-                  >
-                    {skill}
-                  </span>
-                ))}
-              </div>
-            </div>
-
-            <div>
-              <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
-                Tools & Others
-              </h3>
-              <div className="flex flex-wrap gap-2">
-                {["Git", "GitHub", "Postman", "Figma", "LINE Messaging API"].map(
-                  (tool) => (
-                    <span
-                      key={tool}
-                      className="text-xs sm:text-sm text-white bg-[#6D5C55] px-3 py-1 rounded-full"
-                    >
-                      {tool}
-                    </span>
-                  )
-                )}
-              </div>
-            </div>
+            ))}
           </Reveal>
         </div>
       </div>
