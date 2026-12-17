@@ -98,11 +98,11 @@ const AutoService = () => {
                 Project Overview
               </h3>
               <p className=" text-gray-600 leading-relaxed mb-6 text-sm sm:text-base">
-                A comprehensive web application designed to streamline auto
-                service operations. This system enables repair shops to
-                efficiently manage customer data, track repair progress,
-                generate detailed reports, and maintain seamless communication
-                with customers through automated notifications.
+                A full-stack web application that helps auto service businesses
+                manage their daily work. Shops can record repairs, look up a
+                customer's repair history, and generate summary reports.
+                Customers get automatic repair-status updates through LINE, so
+                they always know when their car is ready.
               </p>
 
               <div className="grid md:grid-cols-2 gap-6">
@@ -360,6 +360,17 @@ const AutoService = () => {
                 <div className="flex justify-between items-center">
                   <span className="text-gray-600">Responsive</span>
                   <span className="font-semibold text-green-600">✓ Yes</span>
+                </div>
+                <div className="flex justify-between items-center">
+                  <span className="text-gray-600">Source Code</span>
+                  <a
+                    href="https://github.com/ZulfaBueraheng/AutoService-MERN-stack"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-primary hover:text-secondary transition-colors"
+                  >
+                    GitHub
+                  </a>
                 </div>
               </div>
             </div>

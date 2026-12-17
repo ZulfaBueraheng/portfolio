@@ -11,9 +11,9 @@ const Projects = () => {
   const projectData = [
     {
       id: 1,
-      title: "Auto Service Management",
+      title: "Auto Service Management System",
       description:
-        "A full-featured system for managing repair data, notifying customers, and generating reports.",
+        "A full-stack MERN web app for auto service shops to record repairs, look up repair history, and generate reports, with automatic repair-status updates to customers via LINE.",
       images: [auto1, auto2, auto3],
       link: "/projects/auto-service",
     },

@@ -14,10 +14,11 @@ const Home = () => {
             <span className="text-primary">I'm Zulfa</span>
           </h1>
           <p className="text-xl sm:text-1xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl text-black mb-2 lg:mb-4">
-            Full-Stack Developer
+            Full Stack Developer
           </p>
           <p className="text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl font-medium leading-relaxed text-gray-600 mb-4 lg:mb-6">
-            I create web experiences that are clean, scalable, and user-first.
+            I build web applications end to end, from clean, responsive
+            interfaces to the APIs and databases behind them.
           </p>
           <a
             href="/Resume_ZulfaBueraheng.pdf"
