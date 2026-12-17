@@ -10,6 +10,7 @@ import {
   MessageSquare,
   ExternalLink,
 } from "lucide-react";
+import Reveal from "./Reveal";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -148,7 +149,7 @@ const Contact = () => {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Contact Info */}
-          <div className="">
+          <Reveal>
             <h3 className="hidden lg:block lg:text-xl xl:text-2xl font-semibold text-white mb-6">
               Contact Information
             </h3>
@@ -177,10 +178,13 @@ const Contact = () => {
                 </a>
               ))}
             </div>
-          </div>
+          </Reveal>
 
           {/* Contact Form */}
-          <div className="p-6 sm:p-8 bg-white rounded-2xl shadow-xl">
+          <Reveal
+            delay={150}
+            className="p-6 sm:p-8 bg-white rounded-2xl shadow-xl"
+          >
             <h3 className="text-lg sm:text-xl xl:text-2xl font-semibold text-gray-800 mb-6">
               Send Me a Message
             </h3>
@@ -290,7 +294,7 @@ const Contact = () => {
                 {error && <p className="text-red-500 mt-2">{error}</p>}
               </div>
             </form>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>

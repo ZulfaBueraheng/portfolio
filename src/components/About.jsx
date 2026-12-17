@@ -1,3 +1,11 @@
+import Reveal from "./Reveal";
+
+const stats = [
+  { value: "1+", label: "Years of professional experience" },
+  { value: "6", label: "ERP modules worked on" },
+  { value: "20+", label: "Technologies & tools" },
+];
+
 const About = () => {
   return (
     <section
@@ -14,7 +22,7 @@ const About = () => {
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-0 lg:gap-10 text-left">
-          <div className="indent-8 text-sm sm:text-base xl:text-lg text-gray-700 text-justify lg:leading-relaxed">
+          <Reveal className="text-sm sm:text-base xl:text-lg text-gray-700 leading-relaxed">
             <p className="mb-2 sm:mb-3 lg:mb-6">
               I’m a Full Stack Developer who enjoys turning complex problems
               into simple, intuitive solutions. I currently work on an
@@ -39,9 +47,29 @@ const About = () => {
               grow. If you have a good opportunity that matches my skills and
               experience, please don’t hesitate to contact me.
             </p>
-          </div>
 
-          <div className="md:pl-10 lg:pl-0 space-y-6 lg:space-y-8">
+            <dl className="grid grid-cols-3 gap-3 sm:gap-4 mt-4 lg:mt-2 text-center">
+              {stats.map((stat) => (
+                <div
+                  key={stat.label}
+                  className="bg-white rounded-xl shadow-sm px-2 py-3 sm:py-4"
+                >
+                  <dt className="sr-only">{stat.label}</dt>
+                  <dd className="text-2xl sm:text-3xl xl:text-4xl font-bold text-primary">
+                    {stat.value}
+                  </dd>
+                  <dd className="text-xs sm:text-sm text-gray-600 mt-1 leading-snug">
+                    {stat.label}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </Reveal>
+
+          <Reveal
+            delay={150}
+            className="md:pl-10 lg:pl-0 space-y-6 lg:space-y-8"
+          >
             <div>
               <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
                 Frontend Skills
@@ -123,7 +151,7 @@ const About = () => {
                 )}
               </div>
             </div>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>
