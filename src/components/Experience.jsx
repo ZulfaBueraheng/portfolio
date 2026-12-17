@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import SectionHeading from "./SectionHeading";
 
 const experiences = [
   {
@@ -35,9 +36,7 @@ const Experience = () => {
       className="lg:min-h-screen py-14 sm:py-16 xl:pt-24 bg-white"
     >
       <div className="px-6 sm:px-0 sm:max-w-xl md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto">
-        <h2 className="text-xl sm:text-2xl md:text-3xl xl:text-4xl font-bold text-center py-2 xl:py-4 mb-4 sm:mb-6 lg:mb-8 xl:mb-14">
-          EXPERIENCE
-        </h2>
+        <SectionHeading title="EXPERIENCE" />
 
         <ol className="relative space-y-10 sm:space-y-14">
           <span

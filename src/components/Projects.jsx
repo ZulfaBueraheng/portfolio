@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { ArrowRight, ChevronLeft, ChevronRight, Github } from "lucide-react";
 import Slider from "react-slick";
 import Reveal from "./Reveal";
+import SectionHeading from "./SectionHeading";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import auto1 from "../assets/projects/auto-service/Home.webp";
@@ -100,9 +101,7 @@ const Projects = () => {
     <section id="projects">
       <div className="h-auto py-24 px-4 sm:px-6 lg:px-8 bg-primary">
         <div className="max-w-6xl mx-auto">
-          <h1 className="text-xl sm:text-2xl md:text-3xl xl:text-4xl font-bold text-white text-center mb-6 sm:mb-12">
-            PROJECTS
-          </h1>
+          <SectionHeading title="PROJECTS" light />
           <div className="space-y-8 lg:space-y-10">
             {projectData.map((project) => (
               <Reveal key={project.id}>
