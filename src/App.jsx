@@ -7,6 +7,7 @@ import Projects from "./components/Projects";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import AutoService from "./projects/AutoService";
+import BackToTop from "./components/BackToTop";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 
@@ -29,8 +30,9 @@ function App() {
         } />
         
         <Route path="/projects/auto-service" element={<AutoService />} />
-        
+
       </Routes>
+      <BackToTop />
     </Router>
   );
 }

@@ -33,7 +33,7 @@ const Experience = () => {
   return (
     <section
       id="experience"
-      className="lg:min-h-screen py-14 sm:py-16 xl:pt-24 bg-white"
+      className="lg:min-h-screen py-14 sm:py-16 xl:pt-24 bg-surface"
     >
       <div className="px-6 sm:px-0 sm:max-w-xl md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto">
         <SectionHeading title="EXPERIENCE" />
@@ -41,7 +41,7 @@ const Experience = () => {
         <ol className="relative space-y-10 sm:space-y-14">
           <span
             aria-hidden="true"
-            className="absolute left-[7px] sm:left-[9px] top-2 bottom-2 w-0.5 bg-gray-200"
+            className="absolute left-[7px] sm:left-[9px] top-2 bottom-2 w-0.5 bg-line"
           ></span>
           {experiences.map((exp, idx) => (
             <Reveal
@@ -52,7 +52,7 @@ const Experience = () => {
             >
               <span
                 aria-hidden="true"
-                className={`absolute left-0 top-1.5 h-4 w-4 sm:h-5 sm:w-5 rounded-full border-4 border-white ring-2 ${
+                className={`absolute left-0 top-1.5 h-4 w-4 sm:h-5 sm:w-5 rounded-full border-4 border-surface ring-2 ${
                   exp.current
                     ? "bg-secondary ring-secondary"
                     : "bg-primary ring-primary"
@@ -63,22 +63,22 @@ const Experience = () => {
                   <h3 className="flex flex-wrap items-center gap-2 text-base sm:text-lg xl:text-xl font-bold">
                     {exp.role}
                     {exp.current && (
-                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-green-700 bg-green-100 px-2.5 py-0.5 rounded-full">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-green-700 bg-green-100 dark:text-green-300 dark:bg-green-900/50 px-2.5 py-0.5 rounded-full">
                         <span className="h-1.5 w-1.5 rounded-full bg-green-500"></span>
                         Current
                       </span>
                     )}
                   </h3>
-                  <p className="text-sm lg:text-base font-semibold text-primary">
+                  <p className="text-sm lg:text-base font-semibold text-brand">
                     {exp.company}
                   </p>
                 </div>
-                <span className="text-sm lg:text-base text-gray-500">
+                <span className="text-sm lg:text-base text-subtle">
                   {exp.date}
                 </span>
               </div>
 
-              <ul className="text-sm sm:text-base xl:text-lg text-gray-700 lg:leading-relaxed mb-3 lg:mb-4 space-y-1">
+              <ul className="text-sm sm:text-base xl:text-lg text-body lg:leading-relaxed mb-3 lg:mb-4 space-y-1">
                 {exp.description.map((item, i) => (
                   <li key={i}>• {item}</li>
                 ))}
@@ -88,7 +88,7 @@ const Experience = () => {
                 {exp.tech.map((tech, i) => (
                   <span
                     key={i}
-                    className="text-sm xl:text-base text-gray-700 bg-gray-100 px-3 py-1 rounded-full"
+                    className="text-sm xl:text-base text-body bg-chip px-3 py-1 rounded-full"
                   >
                     {tech}
                   </span>

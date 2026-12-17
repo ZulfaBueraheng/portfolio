@@ -1,13 +1,55 @@
 @import "tailwindcss";
 
+/* Dark mode is toggled by the .dark class on <html> (see index.html and ThemeToggle) */
+@custom-variant dark (&:where(.dark, .dark *));
+
 @theme {
   --color-primary: #4A698A;
   --color-secondary: #C16E70;
   --color-accent: #32465D;
+
+  /* Semantic colors: light values here, dark values in .dark below */
+  --color-surface: #ffffff;        /* cards, white sections */
+  --color-surface-alt: #F2F5F8;    /* About section */
+  --color-surface-muted: #f9fafb;  /* Contact section, carousel area */
+  --color-chip: #f3f4f6;           /* neutral tags */
+  --color-line: #d1d5db;           /* borders, timeline */
+  --color-ink: #1f2937;            /* headings */
+  --color-body: #374151;           /* body text */
+  --color-muted: #4b5563;          /* secondary text */
+  --color-subtle: #6b7280;         /* dates, hints */
+  --color-brand: #4A698A;          /* brand-colored text */
+  --color-brand-ink: #32465D;      /* dark navy text */
+  --color-hero: #E9EBED;
+  --color-hero-alt: #DCDFE3;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-surface: #1e293b;
+  --color-surface-alt: #0f172a;
+  --color-surface-muted: #0f172a;
+  --color-chip: #334155;
+  --color-line: #475569;
+  --color-ink: #f1f5f9;
+  --color-body: #cbd5e1;
+  --color-muted: #94a3b8;
+  --color-subtle: #94a3b8;
+  --color-brand: #8FB0D3;
+  --color-brand-ink: #e2e8f0;
+  --color-hero: #0b1220;
+  --color-hero-alt: #111a2b;
 }
 
 body {
   font-family: 'Poppins', sans-serif;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+}
+
+/* Carousel dots are black by default; make them visible on dark cards */
+.dark .slick-dots li button:before {
+  color: #e2e8f0;
 }
 
 html {
@@ -15,7 +57,7 @@ html {
 }
 
 .text-stroke {
-  -webkit-text-stroke: 3px #32465D;
+  -webkit-text-stroke: 3px var(--color-brand-ink);
 }
 
 .reveal {
@@ -39,18 +81,18 @@ html {
 
 @media (max-width: 1280px) {
   .text-stroke {
-    -webkit-text-stroke: 2.5px #32465D;
+    -webkit-text-stroke: 2.5px var(--color-brand-ink);
   }
 }
 
 @media (max-width: 1024px) {
   .text-stroke {
-    -webkit-text-stroke: 2px #32465D;
+    -webkit-text-stroke: 2px var(--color-brand-ink);
   }
 }
 
 @media (max-width: 768px) {
   .text-stroke {
-    -webkit-text-stroke: 2px #32465D;
+    -webkit-text-stroke: 2px var(--color-brand-ink);
   }
 }

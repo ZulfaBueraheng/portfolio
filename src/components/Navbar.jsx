@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from "react";
 import { useLocation } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
 import { Menu, X } from "lucide-react";
+import ThemeToggle from "./ThemeToggle";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -70,7 +71,7 @@ const Navbar = () => {
   return (
     <nav
       ref={navRef}
-      className="fixed z-50 w-full text-accent bg-white/50 backdrop-blur-md shadow-md"
+      className="fixed z-50 w-full text-brand-ink bg-surface/50 backdrop-blur-md shadow-md"
     >
       <div className="max-w-6xl mx-auto pr-2 xl:pr-0 py-2 flex items-center justify-between">
         <HashLink
@@ -81,6 +82,7 @@ const Navbar = () => {
           Zulfa
         </HashLink>
 
+        <div className="flex items-center gap-1 md:gap-3">
         {/* Desktop */}
         <div className="hidden md:flex space-x-1">
           {navItems.map((item) => (
@@ -99,6 +101,8 @@ const Navbar = () => {
             </HashLink>
           ))}
         </div>
+
+        <ThemeToggle />
 
         {/* Mobile Toggle */}
         <button
@@ -123,6 +127,7 @@ const Navbar = () => {
             />
           </span>
         </button>
+        </div>
       </div>
 
       {/* Mobile Menu: slides open by animating the grid row from 0fr to 1fr */}

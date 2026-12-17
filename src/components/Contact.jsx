@@ -98,7 +98,7 @@ const Contact = () => {
   ];
 
   return (
-    <section id="contact" className="relative overflow-hidden bg-gray-50">
+    <section id="contact" className="relative overflow-hidden bg-surface-muted">
       <div className="absolute inset-0 z-0">
         <div className="w-720 sm:w-700 md:w-680 lg:w-400 xl:w-420 2xl:w-full">
           <svg
@@ -160,20 +160,20 @@ const Contact = () => {
                   href={item.link}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center space-x-4 p-4 bg-white rounded-lg shadow-md transform transition-all duration-300 hover:scale-105 hover:shadow-lg group"
+                  className="flex items-center space-x-4 p-4 bg-surface rounded-lg shadow-md transform transition-all duration-300 hover:scale-105 hover:shadow-lg group"
                 >
                   <div className="transition-colors duration-300 group-hover:text-secondary">
                     {item.icon}
                   </div>
                   <div>
-                    <h4 className="font-semibold text-gray-800">
+                    <h4 className="font-semibold text-ink">
                       {item.title}
                     </h4>
-                    <p className="text-gray-600">{item.info}</p>
+                    <p className="text-muted">{item.info}</p>
                   </div>
                   <ExternalLink
                     size={16}
-                    className="text-gray-400 ml-auto group-hover:text-secondary"
+                    className="text-subtle ml-auto group-hover:text-secondary"
                   />
                 </a>
               ))}
@@ -183,9 +183,9 @@ const Contact = () => {
           {/* Contact Form */}
           <Reveal
             delay={150}
-            className="p-6 sm:p-8 bg-white rounded-2xl shadow-xl"
+            className="p-6 sm:p-8 bg-surface rounded-2xl shadow-xl"
           >
-            <h3 className="text-lg sm:text-xl xl:text-2xl font-semibold text-gray-800 mb-6">
+            <h3 className="text-lg sm:text-xl xl:text-2xl font-semibold text-ink mb-6">
               Send Me a Message
             </h3>
             <form onSubmit={handleSubmit}>
@@ -194,7 +194,7 @@ const Contact = () => {
                   <div>
                     <label
                       htmlFor="name"
-                      className="block font-medium text-gray-700 mb-2"
+                      className="block font-medium text-body mb-2"
                     >
                       <User size={16} className="inline mr-2" />
                       Name
@@ -206,14 +206,14 @@ const Contact = () => {
                       value={formData.name}
                       onChange={handleInputChange}
                       required
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
+                      className="w-full px-4 py-3 border border-line rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
                       placeholder="Enter your name"
                     />
                   </div>
                   <div>
                     <label
                       htmlFor="email"
-                      className="block font-medium text-gray-700 mb-2"
+                      className="block font-medium text-body mb-2"
                     >
                       <Mail size={16} className="inline mr-2" />
                       Email
@@ -225,7 +225,7 @@ const Contact = () => {
                       value={formData.email}
                       onChange={handleInputChange}
                       required
-                      className="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
+                      className="w-full px-4 py-3 border border-line rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
                       placeholder="your.email@example.com"
                     />
                   </div>
@@ -234,7 +234,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="subject"
-                    className="block font-medium text-gray-700 mb-2"
+                    className="block font-medium text-body mb-2"
                   >
                     <MessageSquare size={16} className="inline mr-2" />
                     Subject
@@ -246,7 +246,7 @@ const Contact = () => {
                     value={formData.subject}
                     onChange={handleInputChange}
                     required
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
+                    className="w-full px-4 py-3 border border-line rounded-lg transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
                     placeholder="Subject of your inquiry"
                   />
                 </div>
@@ -254,7 +254,7 @@ const Contact = () => {
                 <div>
                   <label
                     htmlFor="message"
-                    className="block font-medium text-gray-700 mb-2"
+                    className="block font-medium text-body mb-2"
                   >
                     Message
                   </label>
@@ -265,7 +265,7 @@ const Contact = () => {
                     onChange={handleInputChange}
                     required
                     rows={6}
-                    className="w-full px-4 py-3 border border-gray-300 rounded-lg resize-none transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
+                    className="w-full px-4 py-3 border border-line rounded-lg resize-none transition-all duration-200 focus:ring-2 focus:ring-primary focus:border-transparent"
                     placeholder="Write your message here..."
                   />
                 </div>
