@@ -5,9 +5,9 @@ import "slick-carousel/slick/slick-theme.css";
 import { ArrowBigLeftDash, ChevronLeft, ChevronRight } from "lucide-react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
-import HomeImage from "../assets/projects/auto-service/Home.png";
-import RepairImage from "../assets/projects/auto-service/History.png";
-import ReportImage from "../assets/projects/auto-service/Report.png";
+import HomeImage from "../assets/projects/auto-service/Home.webp";
+import RepairImage from "../assets/projects/auto-service/History.webp";
+import ReportImage from "../assets/projects/auto-service/Report.webp";
 
 const AutoService = () => {
   const images = [HomeImage, RepairImage, ReportImage];

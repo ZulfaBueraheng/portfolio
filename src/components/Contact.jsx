@@ -1,6 +1,7 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import emailjs from "@emailjs/browser";
 import {
+  CheckCircle,
   Mail,
   Phone,
   Github,
@@ -20,7 +21,8 @@ const Contact = () => {
     message: "",
   });
 
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  // "idle" | "sending" | "sent"
+  const [status, setStatus] = useState("idle");
   const [error, setError] = useState(null);
 
   const handleInputChange = (e) => {
@@ -30,6 +32,7 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (status !== "idle") return;
 
     const templateParams = {
       from_name: formData.name,
@@ -44,23 +47,24 @@ const Contact = () => {
 
     // ตรวจสอบ Env Variables
     if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
+      console.error("EmailJS environment variables are missing.");
       setError(
-        "Email service is not configured properly. Please check environment variables."
+        "Sorry, the message form is unavailable right now. Please email me directly at zulfa.bg@gmail.com."
       );
       return;
     }
 
+    setStatus("sending");
+    setError(null);
+
     try {
       await emailjs.send(SERVICE_ID, TEMPLATE_ID, templateParams, PUBLIC_KEY);
-      setIsSubmitted(true);
-      setError(null);
-
-      setTimeout(() => {
-        setIsSubmitted(false);
-        setFormData({ name: "", email: "", subject: "", message: "" });
-      }, 3000);
+      setStatus("sent");
+      setFormData({ name: "", email: "", subject: "", message: "" });
+      setTimeout(() => setStatus("idle"), 4000);
     } catch (err) {
       console.error("EmailJS error:", err);
+      setStatus("idle");
       setError("Failed to send message. Please try again later.");
     }
   };
@@ -272,26 +276,43 @@ const Contact = () => {
 
                 <button
                   type="submit"
-                  disabled={isSubmitted}
+                  disabled={status !== "idle"}
+                  aria-busy={status === "sending"}
                   className={`w-full py-3 px-6 flex items-center justify-center space-x-2 font-medium rounded-lg transition-all duration-300 ${
-                    isSubmitted
-                      ? "bg-green-500 text-white cursor-not-allowed"
+                    status === "sent"
+                      ? "bg-green-600 text-white cursor-default"
+                      : status === "sending"
+                      ? "text-white bg-gradient-to-r from-accent to-[#88A1BF] opacity-80 cursor-wait"
                       : "text-white bg-gradient-to-r from-accent to-[#88A1BF] transform hover:scale-105 hover:shadow-lg hover:from-secondary hover:to-[#9D4345] cursor-pointer"
                   }`}
                 >
-                  {isSubmitted ? (
+                  {status === "sending" && (
                     <>
-                      <div className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+                      <span className="w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></span>
+                      <span>Sending...</span>
+                    </>
+                  )}
+                  {status === "sent" && (
+                    <>
+                      <CheckCircle size={20} />
                       <span>Message Sent Successfully!</span>
                     </>
-                  ) : (
+                  )}
+                  {status === "idle" && (
                     <>
                       <Send size={20} />
                       <span>Send Message</span>
                     </>
                   )}
                 </button>
-                {error && <p className="text-red-500 mt-2">{error}</p>}
+                <p role="status" aria-live="polite" className="sr-only">
+                  {status === "sent" ? "Message sent successfully." : ""}
+                </p>
+                {error && (
+                  <p role="alert" className="text-red-500 mt-2">
+                    {error}
+                  </p>
+                )}
               </div>
             </form>
           </Reveal>

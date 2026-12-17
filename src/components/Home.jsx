@@ -78,7 +78,7 @@ const Home = () => {
                 transform="translate(90 100) scale(1.2)"
               />
               <image
-                href="/image.png"
+                href="/profile.webp"
                 x="40"
                 y="40"
                 width="120"
