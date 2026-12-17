@@ -57,7 +57,7 @@ html {
 }
 
 .text-stroke {
-  -webkit-text-stroke: 3px var(--color-brand-ink);
+  -webkit-text-stroke: 2.5px var(--color-brand-ink);
 }
 
 .reveal {
@@ -81,7 +81,7 @@ html {
 
 @media (max-width: 1280px) {
   .text-stroke {
-    -webkit-text-stroke: 2.5px var(--color-brand-ink);
+    -webkit-text-stroke: 2px var(--color-brand-ink);
   }
 }
 
@@ -93,6 +93,6 @@ html {
 
 @media (max-width: 768px) {
   .text-stroke {
-    -webkit-text-stroke: 2px var(--color-brand-ink);
+    -webkit-text-stroke: 1.5px var(--color-brand-ink);
   }
 }

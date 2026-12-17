@@ -19,15 +19,15 @@ const Home = () => {
             </span>
             Building ERP systems @ Bookengine
           </p>
-          <h1 className="text-5xl md:text-6xl lg:text-7xl 2xl:text-8xl font-bold leading-[1.2] mb-3 xl:mb-6">
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl 2xl:text-7xl font-bold leading-[1.2] mb-3 xl:mb-6">
             <span className="text-transparent text-stroke">Hello,</span>
             <br />
             <span className="text-brand">I'm Zulfa</span>
           </h1>
-          <p className="text-xl sm:text-1xl md:text-2xl lg:text-3xl xl:text-4xl 2xl:text-5xl text-ink mb-2 lg:mb-4">
+          <p className="text-lg md:text-xl lg:text-2xl xl:text-3xl text-ink mb-2 lg:mb-4">
             Full Stack Developer
           </p>
-          <p className="text-base md:text-lg lg:text-xl xl:text-2xl 2xl:text-3xl font-medium leading-relaxed text-muted mb-4 lg:mb-6">
+          <p className="text-sm md:text-base lg:text-lg xl:text-xl font-medium leading-relaxed text-muted max-w-xl mx-auto sm:mx-0 mb-4 lg:mb-6">
             I build web applications end to end, from clean, responsive
             interfaces to the APIs and databases behind them.
           </p>
@@ -36,13 +36,13 @@ const Home = () => {
               href="/Resume_ZulfaBueraheng.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block text-sm md:text-base lg:text-lg xl:text-xl font-semibold text-white bg-accent hover:bg-secondary px-6 lg:px-10 py-2 lg:py-3 rounded-full border-2 border-accent hover:border-secondary transition-colors"
+              className="inline-block text-sm lg:text-base font-semibold text-white bg-accent hover:bg-secondary px-6 lg:px-8 py-2 lg:py-2.5 rounded-full border-2 border-accent hover:border-secondary transition-colors"
             >
               View Resume
             </a>
             <a
               href="#contact"
-              className="inline-block text-sm md:text-base lg:text-lg xl:text-xl font-semibold text-brand-ink bg-surface/60 hover:bg-accent hover:text-white px-6 lg:px-10 py-2 lg:py-3 rounded-full border-2 border-brand-ink transition-colors"
+              className="inline-block text-sm lg:text-base font-semibold text-brand-ink bg-surface/60 hover:bg-accent hover:text-white px-6 lg:px-8 py-2 lg:py-2.5 rounded-full border-2 border-brand-ink transition-colors"
             >
               Contact Me
             </a>
