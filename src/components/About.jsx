@@ -1,4 +1,5 @@
 import Reveal from "./Reveal";
+import SectionHeading from "./SectionHeading";
 
 const stats = [
   { value: "1+", label: "Years of professional experience" },
@@ -13,13 +14,10 @@ const About = () => {
       className="lg:min-h-screen py-14 sm:py-16 lg:pt-20 px-10 sm:px-15 md:px-12 lg:px-15 xl:px-8 bg-[#F2F5F8]"
     >
       <div className="max-w-6xl mx-auto text-center">
-        <h2 className="text-xl sm:text-2xl md:text-3xl xl:text-4xl font-bold py-2 xl:py-4">
-          ABOUT ME
-        </h2>
-        <p className="text-xs sm:text-sm md:text-base xl:text-lg text-gray-600 leading-relaxed mb-4 sm:mb-6 xl:mb-12 max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto">
-          Here you will find more information about me, what I do, and my
-          current skills mostly in terms of programming and technology.
-        </p>
+        <SectionHeading
+          title="ABOUT ME"
+          subtitle="Here you will find more information about me, what I do, and my current skills mostly in terms of programming and technology."
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-0 lg:gap-10 text-left">
           <Reveal className="text-sm sm:text-base xl:text-lg text-gray-700 leading-relaxed">

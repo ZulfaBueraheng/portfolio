@@ -12,6 +12,7 @@ import {
   ExternalLink,
 } from "lucide-react";
 import Reveal from "./Reveal";
+import SectionHeading from "./SectionHeading";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -140,16 +141,11 @@ const Contact = () => {
       </div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-5 sm:px-10 h-auto py-24">
-        <div className="text-center mb-4 lg:mb-8">
-          <h2 className="text-xl sm:text-2xl md:text-3xl xl:text-4xl font-bold text-white mb-4">
-            CONTACT
-          </h2>
-          <div className="w-20 h-1 xl:h-2 bg-secondary rounded-full mx-auto"></div>
-          <p className="text-sm sm:text-base xl:text-lg text-white/90 mt-4">
-            I'm open to new opportunities as a Full Stack Developer. Feel free
-            to reach out!
-          </p>
-        </div>
+        <SectionHeading
+          title="CONTACT"
+          subtitle="I'm open to new opportunities as a Full Stack Developer. Feel free to reach out!"
+          light
+        />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
           {/* Contact Info */}
