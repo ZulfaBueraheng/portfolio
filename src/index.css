@@ -22,6 +22,7 @@
   --color-brand-ink: #32465D;      /* dark navy text */
   --color-hero: #E9EBED;
   --color-hero-alt: #DCDFE3;
+  --color-band: #4A698A;           /* Projects, Contact waves, Footer */
 }
 
 .dark {
@@ -39,6 +40,7 @@
   --color-brand-ink: #e2e8f0;
   --color-hero: #0b1220;
   --color-hero-alt: #111a2b;
+  --color-band: #15233a;
 }
 
 body {
