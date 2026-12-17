@@ -4,6 +4,7 @@ import {
   Mail,
   Phone,
   Github,
+  MapPin,
   Send,
   User,
   MessageSquare,
@@ -82,6 +83,12 @@ const Contact = () => {
       info: "ZulfaBueraheng",
       link: "https://github.com/ZulfaBueraheng",
     },
+    {
+      icon: <MapPin size={24} />,
+      title: "Location",
+      info: "Bangkok, Thailand",
+      link: "https://maps.google.com/?q=Bangkok,Thailand",
+    },
   ];
 
   return (
@@ -133,6 +140,10 @@ const Contact = () => {
             CONTACT
           </h2>
           <div className="w-20 h-1 xl:h-2 bg-secondary rounded-full mx-auto"></div>
+          <p className="text-sm sm:text-base xl:text-lg text-white/90 mt-4">
+            I'm open to new opportunities as a Full Stack Developer. Feel free
+            to reach out!
+          </p>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">

@@ -17,18 +17,21 @@ const About = () => {
           <div className="indent-8 text-sm sm:text-base xl:text-lg text-gray-700 text-justify lg:leading-relaxed">
             <p className="mb-2 sm:mb-3 lg:mb-6">
               I’m a Full Stack Developer who enjoys turning complex problems
-              into simple, intuitive solutions. With experience building both
-              the user interface and backend logic, I take pride in delivering
-              applications that are not only functional but also user-centric
-              and reliable.
+              into simple, intuitive solutions. I currently work on an
+              enterprise ERP system covering six business modules: Inventory,
+              Accounts Receivable, Asset Management, Manufacturing, Purchasing,
+              and Warehouse Management. I build frontend screens with Angular
+              and TypeScript, develop backend services and RESTful APIs with
+              Nest.js, and work with PostgreSQL databases.
             </p>
 
             <p className="mb-2 sm:mb-3 lg:mb-6">
-              I enjoy exploring new technologies and constantly challenge myself
-              to improve both in code and in the way I think about product
-              design and user experience. I believe great software is built
-              through collaboration, continuous learning, and attention to
-              detail.
+              I take pride in delivering applications that are not only
+              functional but also user-centric and reliable. I enjoy exploring
+              new technologies and constantly challenge myself to improve, both
+              in code and in the way I think about product design and user
+              experience. I believe great software is built through
+              collaboration, continuous learning, and attention to detail.
             </p>
 
             <p className="mb-2 sm:mb-3 lg:mb-6">
@@ -45,16 +48,18 @@ const About = () => {
               </h3>
               <div className="flex flex-wrap gap-2 ">
                 {[
-                  "JavaScript",
-                  "React",
-                  "Vue",
+                  "Angular",
+                  "React.js",
+                  "Vue.js",
                   "React Native",
+                  "TypeScript",
+                  "JavaScript",
                   "HTML",
                   "CSS",
                   "SCSS",
+                  "Tailwind CSS",
                   "Bootstrap",
                   "Material UI",
-                  "Tailwind CSS",
                   "Responsive Design",
                 ].map((skill) => (
                   <span
@@ -72,10 +77,28 @@ const About = () => {
                 Backend Skills
               </h3>
               <div className="flex flex-wrap gap-2">
-                {["Node.js", "Express.js", "MongoDB"].map((skill) => (
+                {["Node.js", "Nest.js", "Express.js", "RESTful API"].map(
+                  (skill) => (
+                    <span
+                      key={skill}
+                      className="text-xs sm:text-sm text-white bg-primary px-3 py-1 rounded-full"
+                    >
+                      {skill}
+                    </span>
+                  )
+                )}
+              </div>
+            </div>
+
+            <div>
+              <h3 className="text-base xl:text-lg font-semibold mb-2 xl:mb-3">
+                Database
+              </h3>
+              <div className="flex flex-wrap gap-2">
+                {["PostgreSQL", "MongoDB"].map((skill) => (
                   <span
                     key={skill}
-                    className="text-xs sm:text-sm text-white bg-primary px-3 py-1 rounded-full"
+                    className="text-xs sm:text-sm text-white bg-accent px-3 py-1 rounded-full"
                   >
                     {skill}
                   </span>
@@ -88,7 +111,7 @@ const About = () => {
                 Tools & Others
               </h3>
               <div className="flex flex-wrap gap-2">
-                {["Git", "Github", "Figma", "LINE Messaging API"].map(
+                {["Git", "GitHub", "Postman", "Figma", "LINE Messaging API"].map(
                   (tool) => (
                     <span
                       key={tool}
